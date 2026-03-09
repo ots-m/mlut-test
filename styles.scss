@@ -1,0 +1,16 @@
+@use 'mlut' with (
+  $jit: (
+    'output': 'basics/style.css',
+    'content': [
+      'basics/*.html'
+    ]
+  ),
+  $breakpoints: (
+    'xs': 320px,
+  ),
+);
+
+@use '@mlut/core/tools';
+@use '@mlut/core/dist/sass/css/helpers/btn';
+@use '@mlut/core/dist/sass/addons/demo-theme';
+

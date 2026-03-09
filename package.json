@@ -1,0 +1,7 @@
+{
+  "devDependencies": {
+    "@mlut/core": "^2.5.1",
+    "mlut": "^7.1.1",
+    "sass-embedded": "^1.97.3"
+  }
+}
